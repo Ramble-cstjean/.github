@@ -51,6 +51,7 @@ Offrir une application **nouvelle et fiable** pour rester connecté pendant vos 
 | **Base de données** | MariaDB — source de vérité (comptes, salons, messages) |
 | **Temps réel** | Redis (Pub/Sub) + EventBus Node.js/TypeScript (`ws` + `db-writer`) |
 | **Panneau admin** | React 19, Vite, Tailwind — rôle `admin` requis |
+| **Routeur** | Nginx — prod `rmble.ca`, dev `dev.rmble.ca` (mTLS), limitation de débit et en-têtes de sécurité |
 | **Orchestration** | Docker Compose et scripts `.sh` / `.ps1` dans [A26_5A6_04-Rambl](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl) |
 
 Pour le détail des flux (écriture 202 → EventBus → DB + WebSocket), des ports et des prérequis, voir le README d'orchestration.
@@ -63,19 +64,21 @@ Pour le détail des flux (écriture 202 → EventBus → DB + WebSocket), des po
 | :-- | :-- |
 | **Orchestration** *(commencer ici)* | [A26_5A6_04-Rambl](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl) |
 | Application desktop | [A26_5A6_04-Ramble-frontend](https://github.com/Ramble-cstjean/A26_5A6_04-Ramble-frontend) |
+| Application mobile | [A26_5A6_04-Rambl-React-Native](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-React-Native) |
 | API REST | [A26_5A6_04-Rambl-api-rest](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-api-rest) |
 | Service d'authentification | [A26_5A6_04-Rambl-service-authentification](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-service-authentification) |
 | Schéma et migrations (MariaDB) | [A26_5A6_04-Rambl-BD](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-BD) |
 | Bus d'événements (WebSocket + écriture DB) | [A26_5A6_04-Rambl-EventBus](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-EventBus) |
 | Panneau d'administration | [A26_5A6_04-Rambl-panneau-administateur](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-panneau-administateur) |
-| Application mobile | [A26_5A6_04-Rambl-React-Native](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-React-Native) |
+| Routeur Nginx (prod `rmble.ca` · dev `dev.rmble.ca`) | [A26_5A6_04-Rambl-Router-Nginx](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Router-Nginx) |
+| Planification (issues, vue d'ensemble en sous-modules) | [A26_5A6_04-Planning](https://github.com/Ramble-cstjean/A26_5A6_04-Planning) |
 
 <details>
 <summary><strong>Prévu · pas encore développé</strong></summary>
 
 | Rôle | Dépôt |
 | :-- | :-- |
-| Routeur Nginx | [A26_5A6_04-Rambl-Router-Nginx](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Router-Nginx) |
+| Portefeuille (blockchain) | [A26_5A6_04-Rambl-Wallet](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Wallet) |
 
 </details>
 
@@ -83,15 +86,17 @@ Pour le détail des flux (écriture 202 → EventBus → DB + WebSocket), des po
 
 ## Équipe · CST Jean
 
-| | GitHub |
-| :-- | :-- |
-| Xavier Boudreau | [@Xavier-Boudreau](https://github.com/Xavier-Boudreau) |
-| Galilée Wandji | [@GalileeWandji11](https://github.com/GalileeWandji11) |
-| Nicolas Tremblay | [@ChimiChanga75](https://github.com/ChimiChanga75) |
-| Henri Blanchard | [@HenriBlanchard](https://github.com/HenriBlanchard) |
-| Christin Soulières | [@sinistershadow18](https://github.com/sinistershadow18) |
-| Vincent Hottin | [@VincentHottin](https://github.com/VincentHottin) |
-| Yacine Idir | [@YacineIdir](https://github.com/YacineIdir) |
+Classée par nombre de contributions (commits sur les branches principales de tous les dépôts).
+
+| | GitHub | Contributions |
+| :-- | :-- | --: |
+| Yacine Idir | [@YacineIdir](https://github.com/YacineIdir) | 480 |
+| Xavier Boudreau | [@Xavier-Boudreau](https://github.com/Xavier-Boudreau) | 345 |
+| Vincent Hottin | [@VincentHottin](https://github.com/VincentHottin) | 255 |
+| Galilée Wandji | [@GalileeWandji11](https://github.com/GalileeWandji11) | 245 |
+| Henri Blanchard | [@HenriBlanchard](https://github.com/HenriBlanchard) | 158 |
+| Nicolas Tremblay | [@ChimiChanga75](https://github.com/ChimiChanga75) | 156 |
+| Christin Soulières | [@sinistershadow18](https://github.com/sinistershadow18) | 134 |
 
 ---
 
