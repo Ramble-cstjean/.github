@@ -86,17 +86,17 @@ Pour le détail des flux (écriture 202 → EventBus → DB + WebSocket), des po
 
 ## Équipe · CST Jean
 
-Classée par nombre de contributions (commits sur les branches principales de tous les dépôts).
+Classée par nombre de contributions (commits uniques sur toutes les branches de tous les dépôts de l'organisation, soit 1 926 commits au total).
 
-| | GitHub | Contributions |
+| | GitHub | Commits |
 | :-- | :-- | --: |
-| Yacine Idir | [@YacineIdir](https://github.com/YacineIdir) | 480 |
-| Xavier Boudreau | [@Xavier-Boudreau](https://github.com/Xavier-Boudreau) | 345 |
-| Vincent Hottin | [@VincentHottin](https://github.com/VincentHottin) | 255 |
-| Galilée Wandji | [@GalileeWandji11](https://github.com/GalileeWandji11) | 245 |
-| Henri Blanchard | [@HenriBlanchard](https://github.com/HenriBlanchard) | 158 |
-| Nicolas Tremblay | [@ChimiChanga75](https://github.com/ChimiChanga75) | 156 |
-| Christin Soulières | [@sinistershadow18](https://github.com/sinistershadow18) | 134 |
+| Yacine Idir | [@YacineIdir](https://github.com/YacineIdir) | 524 |
+| Xavier Boudreau | [@Xavier-Boudreau](https://github.com/Xavier-Boudreau) | 365 |
+| Galilée Wandji | [@GalileeWandji11](https://github.com/GalileeWandji11) | 266 |
+| Vincent Hottin | [@VincentHottin](https://github.com/VincentHottin) | 264 |
+| Henri Blanchard | [@HenriBlanchard](https://github.com/HenriBlanchard) | 168 |
+| Nicolas Tremblay | [@ChimiChanga75](https://github.com/ChimiChanga75) | 166 |
+| Christin Soulières | [@sinistershadow18](https://github.com/sinistershadow18) | 137 |
 
 ---
 
