@@ -72,14 +72,12 @@ Pour le détail des flux (écriture 202 → EventBus → DB + WebSocket), des po
 | Panneau d'administration | [A26_5A6_04-Rambl-panneau-administateur](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-panneau-administateur) |
 | Routeur Nginx (prod `rmble.ca` · dev `dev.rmble.ca`) | [A26_5A6_04-Rambl-Router-Nginx](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Router-Nginx) |
 | Planification (issues, vue d'ensemble en sous-modules) | [A26_5A6_04-Planning](https://github.com/Ramble-cstjean/A26_5A6_04-Planning) |
-
+| Portefeuille (blockchain) | [A26_5A6_04-Rambl-Wallet](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Wallet) |
 <details>
 <summary><strong>Prévu · pas encore développé</strong></summary>
 
 | Rôle | Dépôt |
 | :-- | :-- |
-| Portefeuille (blockchain) | [A26_5A6_04-Rambl-Wallet](https://github.com/Ramble-cstjean/A26_5A6_04-Rambl-Wallet) |
-
 </details>
 
 ---
