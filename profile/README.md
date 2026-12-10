@@ -117,7 +117,7 @@ Contributions comptées depuis le début, dans tous les dépôts de l'organisati
 | Vincent Hottin | [@VincentHottin](https://github.com/VincentHottin) | 355 | 75 | **430** |
 | Yacine Idir | [@YacineIdir](https://github.com/YacineIdir) | 708 | 74 | **782** |
 | Galilée Wandji | [@GalileeWandji11](https://github.com/GalileeWandji11) | 313 | 48 | **361** |
-| Christian Soulier | [@sinistershadow18](https://github.com/sinistershadow18) | 278 | 52 | **330** |
+| Christin Soulieres | [@sinistershadow18](https://github.com/sinistershadow18) | 278 | 52 | **330** |
 | Henri Blanchard | [@HenriBlanchard](https://github.com/HenriBlanchard) | 268 | 23 | **291** |
 | Nicolas Tremblay | [@ChimiChanga75](https://github.com/ChimiChanga75) | 213 | 43 | **256** |
 
